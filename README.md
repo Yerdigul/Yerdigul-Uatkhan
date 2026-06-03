@@ -1,6 +1,6 @@
 # Hi, I'm Yerdigul Uatkhan 👋
 
-**Data Analyst | Aspiring Data Scientist | AI & Machine Learning Learner**
+**Data Analyst | Data Scientist | AI & Machine Learning Learner**
 
 I build data-driven solutions using analytics, visualization, machine learning, and business understanding. My focus is on transforming raw data into clear insights, dashboards, models, and practical recommendations for decision-making.
 
@@ -26,11 +26,10 @@ This project combines data analysis, feature engineering, classification modelin
 
 I have a Master’s degree in Industrial and Systems Engineering with a focus on Data Analytics and Optimization from The Ohio State University.
 
-My background combines data analytics, business intelligence, visualization, machine learning, survey analytics, and institutional research. I have experience working with dashboards, institutional reports, multilingual survey feedback, NLP-based analysis, and data-driven decision support.
+My background combines data analytics, business intelligence, visualization, machine learning, survey analytics, and institutional research. I have experience working with dashboards, institutional reports, multilingual survey feedback, and data-driven decision support.
 
-I am especially interested in the connection between **Data Science, AI, Machine Learning, and real business problems**. I enjoy projects where data can be used to understand behavior, improve processes, predict outcomes, and support smarter decisions.
 
-Currently, I am developing my GitHub portfolio with practical projects in Python, Power BI, machine learning, NLP, and data visualization.
+Currently, I am developing my GitHub portfolio with practical projects in Python, Power BI, machine learning, CV, and data visualization.
 
 ---
 
@@ -48,8 +47,6 @@ Currently, I am developing my GitHub portfolio with practical projects in Python
 
 ### Python & Data Analysis
 - Python
-- pandas
-- NumPy
 - Jupyter Notebook
 - Data cleaning
 - Exploratory data analysis
@@ -59,7 +56,7 @@ Currently, I am developing my GitHub portfolio with practical projects in Python
 - scikit-learn
 - TensorFlow
 - Keras
-- Classification models
+- ML models
 - Model training and evaluation
 - Predictive analytics
 - AI-powered analytics
@@ -75,8 +72,7 @@ Currently, I am developing my GitHub portfolio with practical projects in Python
 - GitHub
 - Git
 - Streamlit
-- Survey platforms
-- Institutional reporting systems
+
 
 ---
 
@@ -95,10 +91,10 @@ Survey analytics project focused on response rates, course evaluation results, i
 NLP project for analyzing open-ended survey comments, identifying sentiment, extracting key themes, and generating actionable insights.
 
 ### Power BI Dashboard Portfolio
-Business intelligence dashboards for performance monitoring, survey analytics, KPI tracking, and decision support.
+Business intelligence dashboards for performance monitoring, University Performance, KPI tracking, and decision support.
 
 ### Customer Churn Analysis
-Data analysis and visualization project focused on customer behavior, satisfaction, complaints, and churn-risk insights.
+Data analysis and visualization project focused on customer behavior, satisfaction, complaints, churn-risk insights and ect.
 
 ### Spotify Music Trends Visualization
 Python and Streamlit project analyzing Spotify music trends and creating interactive visualizations.
@@ -109,10 +105,10 @@ Python and Streamlit project analyzing Spotify music trends and creating interac
 
 - Machine learning model development
 - AI and Data Science fundamentals
-- Deep Learning basics
+- Deep Learning
+- Computer Vision
 - Power BI dashboard optimization
 - Git and GitHub portfolio building
-- Data storytelling for business communication
 - AI agents for analytics and decision support
 
 ---
@@ -132,18 +128,15 @@ Satbayev University
 
 - Recipient of the Bolashak International Scholarship
 - 3rd Place Winner at QazDatathon 2025 as Team Lead of Data Nomads
-- Experience in institutional analytics, Power BI dashboards, NLP, survey analytics, and machine learning projects
 - Mentor for Data Science students and analytics interns
 
 ---
 
 ## Career Goal
 
-My goal is to grow as a Data Scientist and AI/ML-focused Data Analyst by building practical, business-oriented analytics solutions that connect data, models, dashboards, and decision-making.
+My goal is to grow as a Data Scientist and AI/ML-Engineer.
 
 ---
 
 ## Connect with Me
-
-- LinkedIn: add your LinkedIn link here
 - Email: yerdigul.uatkhan@gmail.com
